@@ -109,11 +109,27 @@ button:focus {
 }
 
 .delete-btn,
-.ongoing-btn,
-.pending-btn,
+.ongoing-btn{
+  background: #e0e7ff;
+  color: #6366f1;
+  border: none;
+  padding: 0.8rem;
+  cursor: pointer;
+  border-radius: 0.4rem;
+  margin-left: 0.4rem;
+}
+.pending-btn {
+  background: #ffe4e6;
+  color: #f43f5e;
+  border: none;
+  padding: 0.8rem;
+  cursor: pointer;
+  border-radius: 0.4rem;
+  margin-left: 0.4rem;
+}
 .done-btn {
-  background: #dc3246;
-  color: white;
+  background: #d1fae5;
+  color: #10b981;
   border: none;
   padding: 0.8rem;
   cursor: pointer;
